@@ -1,0 +1,43 @@
+.search-game {
+  display: inline-flex;
+  flex-direction: row;
+  padding-bottom: 50px;
+  margin:auto;
+}
+
+.form-control {
+  box-shadow: 0 10px 40px 0 #B0C1D9;
+  width: 400px;
+}
+
+.search-game-input {
+  order: 1;
+  padding: 0 24px 0 0;
+  vertical-align: baseline;
+}
+
+.search-game-button {
+  order: 2;
+  padding: 0 24px 0 8px;
+  vertical-align: baseline;
+}
+
+.search-game-button > .search-button {
+  width: 80px;
+}
+
+.search-game-list {
+  order: 3;
+  padding: 0 8px 0 8px;
+}
+
+.search-select {
+  cursor: pointer;
+  height: 38px;
+  width: 200px;
+  border: 2px solid #17548e;
+  color: #17548e;
+  appearance: none;
+  padding-left: 8px;
+  background: url(/assets/images/dropdown.png) no-repeat 90%;
+}
